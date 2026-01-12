@@ -20,3 +20,5 @@ This project also includes a widget extension for setting up the custom countdow
 
 For a complete overview, see 
 [Scheduling an alarm with AlarmKit](https://developer.apple.com/documentation/alarmkit/scheduling-an-alarm-with-alarmkit).
+
+---
